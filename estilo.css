@@ -1,0 +1,42 @@
+.pudim img {
+    display: block;
+    margin: 0 auto;
+    width: 600px;
+    border: 2px solid blanchedalmond;
+    border-radius: 10px;
+}
+
+.texto{
+    background-color: blanchedalmond;
+    width: 600px;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid blanchedalmond;
+    border-radius: 10px;
+}
+
+.texto .titulo {
+    text-align: center;
+}
+
+.receita{
+    background-color: blanchedalmond;
+    width: 600px;
+    display: block;
+    margin: 0 auto;
+    border: 2px solid blanchedalmond;
+    border-radius: 10px;
+}
+
+.rodape {
+    background-color: blanchedalmond;
+    width: 600px;
+    margin: 20px auto 40px auto; /* espaço em cima e embaixo */
+    border: 2px solid blanchedalmond;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #555;
+}
